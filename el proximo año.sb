@@ -1,0 +1,6 @@
+TextWindow.WriteLine("Ian Santos")
+TextWindow.WriteLine("4to BACO A")
+TextWindow.WriteLine("25/03/2026")
+TextWindow.WriteLine("Ingrese su edad: ")
+edad = TextWindow.ReadNumber() + 1
+TextWindow.WriteLine("El proximo año tendras " + edad)

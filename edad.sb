@@ -1,0 +1,10 @@
+TextWindow.WriteLine("Ian Santos")
+TextWindow.WriteLine("4to BACO A")
+TextWindow.WriteLine("25/03/2026")
+TextWindow.WriteLine("Ingrese su edad: ")
+edad = TextWindow.ReadNumber()
+If edad > 18 Then
+ TextWindow.WriteLine("Usted es mayor de edad")
+Else 
+TextWindow.WriteLine("Usted es menor de edad")
+EndIf
